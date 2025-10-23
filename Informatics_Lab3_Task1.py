@@ -1,3 +1,7 @@
+# Author = Komlev Maxim Vladimirovich
+# Group = P3111
+# Date = 23.10.2025
+
 import re
 
 def check(text):
@@ -20,4 +24,5 @@ tests = [
 for test in tests:
     print("Тест:", (test))
     print("Результат:", (check(test)))
+
     print()
