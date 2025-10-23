@@ -1,3 +1,7 @@
+# Author = Komlev Maxim Vladimirovich
+# Group = P3111
+# Date = 23.10.2025
+
 import re
 
 def msg(text):   
@@ -17,4 +21,5 @@ tests = [
 for test in tests:
     print("Ввод:   ", test)
     print("Вывод:  ", msg(test))
+
     print()
